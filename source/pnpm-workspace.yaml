@@ -1,0 +1,8 @@
+nodeLinker: hoisted
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - miaoda-sc-plugin
+  - miaoda-react-devkit
+lockfileIncludeTarballUrl: false
+strictDepBuilds: false
+trustLockfile: true
